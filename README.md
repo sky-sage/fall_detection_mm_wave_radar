@@ -36,17 +36,17 @@ Training note: this project used pseudolabeling to produce training labels from 
 ### Images
 Project images (flowchart, metrics and example outputs) are included for reference below.
 
-![Architecture flowchart](flowchart.jpeg)
+![Architecture flowchart](images/flowchart.jpeg)
 
-![Classifier outcome example](classifier_outcome.jpeg)
+![Classifier outcome example](images/classifier_outcome.jpeg)
 
-![Confusion matrix](confusion_matrix.png)
+![Confusion matrix](images/confusion_matrix.png)
 
-![Accuracy metrics (pseudo training)](accuracy_metrics_(pseudo_training).jpg)
+![Accuracy metrics (pseudo training)](images/accuracy_metrics_(pseudo_training).jpg)
 
 Hardware used: (Ti AWR6843 AOP)
 
-![Radar hardware](radar.png)
+![Radar hardware](/images/radar.png)
 
 Hardware: Texas Instruments AWR6843 — full datasheet: https://www.ti.com/product/AWR6843
 
